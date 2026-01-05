@@ -10,7 +10,7 @@ function ChatMessages({ chatMessages }) {
     if (containerElem) {
       containerElem.scrollTop = containerElem.scrollHeight; //this helps us to controll how to scroll
     }
-  }, [chatMessages]); //hooks should not be inside anything life if statement or for loop
+  }, [chatMessages]); //hooks should not be inside anything like if statement or for loop
   //useEffect = run some code after the component is created or updated
   //[chatMtessages] this is called depedency array , for useEffect to not run evry often we use dependecy to control when the useEffect hould run
 
